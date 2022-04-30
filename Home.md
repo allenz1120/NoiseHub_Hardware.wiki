@@ -138,7 +138,7 @@ Since the central server pi’s function is just to aggregate audio/temperature 
 ![Pi with thermistor and microphone](https://github.com/ibchand/NoiseHub/blob/main/assets/readme/Thermistor_Mic_Diagram.jpg?raw=true)
 
 
-<!-- NEW SECTION →
+<!-- NEW SECTION-->
 ## Resources
 #Here you can find links to the datasheets for all the hardware used
 
