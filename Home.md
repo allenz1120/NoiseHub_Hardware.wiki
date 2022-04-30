@@ -140,7 +140,7 @@ Since the central server pi’s function is just to aggregate audio/temperature 
 
 <!-- NEW SECTION-->
 ## Resources
-#Here you can find links to the datasheets for all the hardware used
+# Here you can find links to the datasheets for all the hardware used
 
 [Thermistor](https://cdn-shop.adafruit.com/datasheets/DS18B20.pdf )
 [Garmin LIDAR-Lite v4 LED](https://cdn-shop.adafruit.com/product-files/4441/4441_LIDAR-Lite+LED+v4+Instructions_EN-US.pdf )
