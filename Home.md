@@ -78,7 +78,7 @@ $589.06
 ## Power Requirements
 The Raspberry Pi 4B uses a 5.1 DC output with a USB C cable. All other sensors are plugged into the pi and are powered through it. The Garmin lidar sensor requires 5V, unless specified otherwise by pre soldered breakout boards. The temperature sensor required 3.3V to operate. Lastly, the audio microphone uses the USB A port which is a standard of 5V.
 
-<!-- NEW SECTION →
+<!-- NEW SECTION -->
 ## Lidar Pi
 Requires:
 (1) Raspberry Pi 4B
